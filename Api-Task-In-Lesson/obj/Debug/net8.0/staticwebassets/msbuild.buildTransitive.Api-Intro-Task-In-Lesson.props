@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Api-Intro-Task-In-Lesson.props" />
+</Project>

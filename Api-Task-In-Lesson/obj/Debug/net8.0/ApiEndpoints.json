@@ -1,0 +1,250 @@
+[
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Admin.CityController",
+    "Method": "Create",
+    "RelativePath": "api/admin/City/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Api_Intro_Task_In_Lesson.DTOs.City.CityCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Admin.CityController",
+    "Method": "Delete",
+    "RelativePath": "api/admin/City/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Admin.CityController",
+    "Method": "Edit",
+    "RelativePath": "api/admin/City/Edit/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Api_Intro_Task_In_Lesson.DTOs.City.CityEditDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Admin.CityController",
+    "Method": "GetAll",
+    "RelativePath": "api/admin/City/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Admin.CountryController",
+    "Method": "Create",
+    "RelativePath": "api/admin/Country/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Api_Intro_Task_In_Lesson.DTOs.Country.CountryCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Admin.CountryController",
+    "Method": "Delete",
+    "RelativePath": "api/admin/Country/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Admin.CountryController",
+    "Method": "Edit",
+    "RelativePath": "api/admin/Country/Edit/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Api_Intro_Task_In_Lesson.DTOs.Country.CountryEditDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Client.CityController",
+    "Method": "Filter",
+    "RelativePath": "api/City/Filter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "filter",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Client.CityController",
+    "Method": "GetAll",
+    "RelativePath": "api/City/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Client.CityController",
+    "Method": "GetById",
+    "RelativePath": "api/City/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Client.CityController",
+    "Method": "Search",
+    "RelativePath": "api/City/Search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Client.CityController",
+    "Method": "Sort",
+    "RelativePath": "api/City/Sort",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sort",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Client.CountryController",
+    "Method": "GetAll",
+    "RelativePath": "api/Country/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Client.CountryController",
+    "Method": "GetById",
+    "RelativePath": "api/Country/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Client.CountryController",
+    "Method": "Search",
+    "RelativePath": "api/Country/Search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Intro_Task_In_Lesson.Controllers.Client.CountryController",
+    "Method": "Sort",
+    "RelativePath": "api/Country/Sort",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sort",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
